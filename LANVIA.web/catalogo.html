@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Directorio | LANVÍA</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/main-style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Directorio profesional</a></li>
+      <li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li>
+      <li><a href="index.html#eventos">Eventos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion">
+      <a class="btn sec" href="formularios.html#login">Iniciar sesión</a>
+      <a class="btn" href="formularios.html#registro">Registrarse</a>
+    </div>
+    <div id="con-sesion" class="sesion" hidden>
+      <span id="saludo"></span>
+      <a class="btn" href="formularios.html#alta">Dar de alta un servicio</a>
+      <button type="button" class="btn sec" id="salir">Cerrar sesión</button>
+    </div>
+  </header>
+  <main>
+    <h1>Directorio profesional</h1>
+    <div class="catalogo">
+      <aside>
+        <h2>Filtros</h2>
+        <label for="texto">Buscar</label><input type="search" id="texto">
+        <label for="area">Área</label>
+        <select id="area"><option value="">Todas</option><option>Fontanería</option><option>Psicología</option><option>Cuidados</option><option>Educación</option></select>
+        <label for="modo">Modalidad</label>
+        <select id="modo"><option value="">Todas</option><option value="Cita">Cita</option><option value="Presupuesto">Presupuesto</option><option value="Mentoría">Mentoría</option><option value="social">Tarifa social</option><option value="pro">Profesional</option></select>
+      </aside>
+      <section aria-label="Resultados">
+        <p id="total" role="status"></p>
+        <div id="fichas" class="rejilla"></div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Altas presenciales de trabajadoras y estudiantes: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p>
+    <p><a href="formularios.html">Formularios</a> · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

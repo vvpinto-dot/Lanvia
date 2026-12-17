@@ -1,0 +1,72 @@
+/* LANVÍA - Mobile first */
+:root{--ria:#1E3A5F;--cobre:#A8431F;--social:#2E7D32;--fondo:#F8F9FA;--texto:#1A1A1A}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 "Plus Jakarta Sans",system-ui,sans-serif;background:var(--fondo);color:var(--texto);
+  display:grid;grid-template-rows:auto 1fr auto;min-height:100vh;grid-template-columns:minmax(0,1fr)}
+a{color:var(--ria)}
+[hidden]{display:none!important}
+h1,h2,h3{line-height:1.2;color:var(--ria)}
+h1{font-size:clamp(1.8rem,6vw,3rem);font-weight:800}
+
+/* Menú con Flexbox */
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem;background:#fff;border-bottom:4px solid var(--ria)}
+.logo{display:flex;flex-direction:column;text-decoration:none;font-size:1.4rem}
+.logo small{font-size:.8rem}
+header > nav ul{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;margin:0;padding:0}
+.sesion{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+
+main{width:100%;max-width:1200px;margin:0 auto;padding:1rem}
+section{margin-block:2rem}
+footer{background:var(--ria);color:#fff;padding:1rem;text-align:center}
+footer a{color:#fff}
+
+.btn{display:inline-block;font:inherit;font-weight:600;background:var(--cobre);color:#fff;border:2px solid var(--cobre);border-radius:8px;padding:.5rem 1rem;text-decoration:none;cursor:pointer}
+.btn.sec{background:#fff;color:var(--ria);border-color:var(--ria)}
+.btn:not(:disabled):hover{filter:brightness(1.12);text-decoration:underline}
+:focus-visible{outline:3px solid #C77700;outline-offset:2px}
+
+.hero{background:var(--ria);color:#fff;border-radius:16px;padding:1.5rem}
+.hero h1{color:#fff;margin-top:0;max-width:20ch}
+.buscador{display:grid;gap:.5rem;background:#fff;color:var(--texto);padding:1rem;border-radius:12px}
+label{font-weight:600}
+input,select,textarea{font:inherit;width:100%;padding:.6rem;border:2px solid #667;border-radius:8px}
+input[type="email"]:focus{border-color:var(--ria);background:#eef4fc}
+input:user-invalid,textarea:user-invalid,select:user-invalid{border-color:#B00020}
+input:valid:not([type="search"]):not(:placeholder-shown){border-color:var(--social)}
+a[href^="mailto:"]{font-weight:600}
+a[href^="mailto:"]::before{content:"✉ "}
+
+/* Catálogo con Grid: 1 columna en móvil */
+.rejilla{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #ccd;border-radius:12px;overflow:hidden}
+.cover{height:80px;background:var(--ria)}
+.card:nth-child(even) .cover{background:var(--cobre)}
+.avatar{display:grid;place-items:center;width:64px;height:64px;margin:-32px 1rem 0;border-radius:50%;background:#fff;border:3px solid var(--ria);font-weight:800}
+.card-header{display:flex;flex-wrap:wrap;gap:.4rem;padding:.5rem 1rem}
+.card-header + .card-body{padding:0 1rem;flex:1}
+.card-body h3:first-of-type{margin:.25rem 0}
+.etiqueta{font-size:.85rem;font-weight:600;color:#fff;background:var(--ria);border-radius:4px;padding:0 .5rem}
+.etiqueta::before{content:"✓ "}
+.etiqueta.social{background:var(--social)}
+.card-pie{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:1rem}
+
+.catalogo,.formularios,.pasos{display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr)}
+aside{background:#fff;padding:1rem;border-radius:12px;align-self:start}
+.cifras,.sellos{display:flex;flex-wrap:wrap;justify-content:space-around;gap:1rem;text-align:center;list-style:none;padding:0}
+.cifras strong{display:block;font-size:2.2rem;color:var(--ria)}
+.sellos li{border:2px solid #666;color:#555;padding:.5rem 1rem}
+.pasos{padding-left:1.2rem}
+form:not(.buscador){display:flex;flex-direction:column;gap:.5rem}
+.formularios > section{background:#fff;padding:1rem;border-radius:12px;margin:0}
+.error{color:#B00020;font-weight:600}
+
+/* Tablet */
+@media (min-width:768px){
+  .rejilla{grid-template-columns:repeat(2,1fr)}
+  .pasos{grid-template-columns:repeat(3,1fr)}
+  .formularios{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .buscador{grid-template-columns:auto 1fr auto 1fr auto;align-items:center}
+  .catalogo{grid-template-columns:220px minmax(0,1fr)}
+}
+/* Escritorio */
+@media (min-width:1280px){ .rejilla{grid-template-columns:repeat(3,1fr)} }

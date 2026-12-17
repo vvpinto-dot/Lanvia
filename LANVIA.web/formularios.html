@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formularios | LANVÍA</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/main-style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Directorio profesional</a></li>
+      <li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li>
+      <li><a href="index.html#eventos">Eventos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion">
+      <a class="btn sec" href="formularios.html#login">Iniciar sesión</a>
+      <a class="btn" href="formularios.html#registro">Registrarse</a>
+    </div>
+    <div id="con-sesion" class="sesion" hidden>
+      <span id="saludo"></span>
+      <a class="btn" href="formularios.html#alta">Dar de alta un servicio</a>
+      <button type="button" class="btn sec" id="salir">Cerrar sesión</button>
+    </div>
+  </header>
+  <main>
+    <h1>Formularios y gestión</h1>
+    <div class="formularios">
+      <section id="registro"><h2>Registro de vecina</h2>
+        <form id="f-registro">
+          <label for="r-nombre">Nombre</label><input type="text" id="r-nombre" name="r-nombre" required>
+          <label for="r-email">Correo electrónico</label><input type="email" id="r-email" name="r-email" required>
+          <label for="r-pass">Contraseña (mínimo 8 caracteres)</label><input type="password" id="r-pass" name="r-pass" required minlength="8">
+          <label for="r-cp">Código postal</label><input type="text" id="r-cp" name="r-cp" required pattern="48[0-9]{{3}}" inputmode="numeric">
+          <label for="r-tel">Teléfono</label><input type="tel" id="r-tel" name="r-tel" required pattern="[6789][0-9]{{8}}">
+          <button class="btn">Crear cuenta</button>
+          <p id="ok-registro" role="status"></p>
+        </form>
+      </section>
+      <section id="login"><h2>Inicio de sesión</h2>
+        <form id="f-login">
+          <label for="l-email">Correo electrónico</label><input type="email" id="l-email" name="l-email" required>
+          <label for="l-pass">Contraseña</label><input type="password" id="l-pass" name="l-pass" required>
+          <button class="btn">Entrar</button>
+          <p id="error-login" class="error" role="alert"></p>
+        </form>
+        <p class="nota">Cuenta de prueba: amaia@lanvia.example / Lanvia2026</p>
+      </section>
+      <section id="alta"><h2>Alta de servicio</h2>
+        <p id="aviso-alta">Inicia sesión para dar de alta un servicio.</p>
+        <form id="f-alta" hidden>
+          <label for="a-nombre">Nombre del servicio</label><input type="text" id="a-nombre" name="a-nombre" required>
+          <label for="a-area">Área</label><select id="a-area" required><option value="">Elige un área</option><option>Fontanería</option><option>Psicología</option><option>Cuidados</option><option>Educación</option></select>
+          <label for="a-desc">Descripción</label><textarea id="a-desc" required></textarea>
+          <label for="a-precio">Precio por hora (€)</label><input type="number" id="a-precio" name="a-precio" required min="0" step="0.5">
+          <label for="a-fecha">Fecha para la cita presencial</label><input type="datetime-local" id="a-fecha" name="a-fecha" required>
+          <p class="nota">Lleva a la cita: DNI, titulación u hoja de vida laboral, homologación si procede y padrón (puede enviarse online). Cuota: 25 € al año o 3 € al mes.</p>
+          <button class="btn">Ver vista previa</button>
+          <div id="vista" aria-live="polite"></div>
+        </form>
+      </section>
+      <section id="solicitud"><h2>Solicitud de información o cita</h2>
+        <form id="f-solicitud">
+          <label for="s-servicio">Servicio</label><select id="s-servicio" required><option value="">Elige un servicio</option></select>
+          <label for="s-nombre">Tu nombre</label><input type="text" id="s-nombre" name="s-nombre" required>
+          <label for="s-email">Tu correo</label><input type="email" id="s-email" name="s-email" required>
+          <label for="s-fecha">Fecha preferida (opcional)</label><input type="date" id="s-fecha" name="s-fecha" >
+          <label for="s-msg">Mensaje</label><textarea id="s-msg" required></textarea>
+          <button class="btn">Preparar correo</button>
+          <p id="ok-solicitud" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Altas presenciales de trabajadoras y estudiantes: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p>
+    <p><a href="formularios.html">Formularios</a> · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

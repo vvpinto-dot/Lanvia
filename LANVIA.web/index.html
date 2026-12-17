@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | LANVÍA</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Directorio profesional</a></li>
+      <li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li>
+      <li><a href="index.html#eventos">Eventos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion">
+      <a class="btn sec" href="FORMULARIOS.HTML#registro">Iniciar sesión</a>
+      <a class="btn" href="formularios.html#registro">Registrarse</a>
+    </div>
+    <div id="con-sesion" class="sesion" hidden>
+      <span id="saludo"></span>
+      <a class="btn" href="formularios.html#alta">Dar de alta un servicio</a>
+      <button type="button" class="btn sec" id="salir">Cerrar sesión</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Encuentra mujeres profesionales y servicios de confianza en tu barrio.</h1>
+      <p>Fontanería, psicología, cuidados, apoyo escolar y comercio local en Otxarkoaga-Txurdinaga. Sin intermediarios.</p>
+      <form class="buscador" action="catalogo.html">
+        <label for="area">Área</label>
+        <select id="area" name="area"><option value="">Todas</option><option>Fontanería</option><option>Psicología</option><option>Cuidados</option><option>Educación</option></select>
+        <label for="modo">Tipo</label>
+        <select id="modo" name="modo"><option value="">Todos</option><option value="pro">Profesional</option><option value="social">Tarifa social / Estudiante</option></select>
+        <button class="btn">Buscar ahora</button>
+      </form>
+    </section>
+    <section>
+      <h2>Destacadas</h2>
+      <div id="destacadas" class="rejilla"></div>
+      <p><a class="btn sec" href="catalogo.html">Ver todo el directorio</a></p>
+    </section>
+    <section class="cifras" aria-label="Impacto">
+      <p><strong>+30</strong> profesionales y aprendices</p>
+      <p><strong>100 %</strong> verificadas presencialmente</p>
+      <p><strong>Distrito 03</strong> Bilbao</p>
+    </section>
+    <section>
+      <h2>¿Cómo funciona LANVÍA?</h2>
+      <ol class="pasos">
+        <li><h3>Explora el catálogo</h3><p>Filtra por oficio, tarifa social o área.</p></li>
+        <li><h3>Contacta directamente</h3><p>Pide cita o presupuesto sin comisiones.</p></li>
+        <li><h3>Impulsa el barrio</h3><p>Apoyas el autoempleo femenino y la formación local.</p></li>
+      </ol>
+    </section>
+    <section id="eventos"><h2>Eventos</h2><p>Pronto publicaremos los encuentros del distrito.</p></section>
+    <section><h2>Lo hacemos posible</h2>
+      <ul class="sellos"><li>Ayuntamiento de Bilbao</li><li>Emakumeak</li><li>Lanbide</li></ul>
+    </section>
+  </main>
+  <footer>
+    <p>Altas presenciales de trabajadoras y estudiantes: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p>
+    <p><a href="formularios.html">Formularios</a> · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
