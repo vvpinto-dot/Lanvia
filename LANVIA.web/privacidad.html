@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidad | LANVÍA</title>
+  <link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+  <header>
+    <a class="menu" href="index.html"><img src="Logo.index.jpeg" width="50" height="50" alt="LANVÍA"><span class="menutexto"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Directorio profesional</a></li><li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="equipo.html">Equipo</a></li><li><a href="proyectos.html">Proyectos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion"><a class="btn sec" href="formularios.html#login">Iniciar sesión</a><a class="btn" href="formularios.html#registro">Registrarse</a></div>
+    <div id="con-sesion" class="sesion" hidden><span id="saludo"></span><a class="btn" href="catalogo.html?favoritas=1">Mis favoritas</a><button type="button" class="btn sec" id="salir">Cerrar sesión</button></div>
+  </header>
+  <main>
+    <article class="pagina-documento">
+      <header class="pagina-documento-cabecera"><p class="documento-etiqueta">Protección de datos</p><h1>Política de privacidad</h1><p>Información sobre el tratamiento de datos personales en LANVÍA.</p></header>
+      <section><h2>1. Responsable del tratamiento</h2><p>LANVÍA es un proyecto de proximidad vinculado al Distrito 03 de Bilbao. Para consultas sobre privacidad: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a>.</p></section>
+      <section><h2>2. Datos que pueden recogerse</h2><ul><li>Nombre y correo electrónico de las cuentas vecinas.</li><li>Código postal y teléfono proporcionados voluntariamente.</li><li>Profesionales, servicios, preferencias y perfiles guardados como favoritas.</li><li>Reseñas, valoraciones y comentarios publicados por usuarias registradas.</li><li>Mensajes que se preparen a través del formulario de contacto.</li></ul></section>
+      <section><h2>3. Finalidades</h2><p>Gestionar el registro e inicio de sesión, facilitar el contacto, guardar perfiles favoritos, mostrar reseñas y mejorar los servicios del directorio.</p></section>
+      <section><h2>4. Base de legitimación</h2><p>La prestación del servicio se basa en el consentimiento de la usuaria al crear una cuenta o publicar una reseña. Puede retirar su consentimiento dejando de usar estas funciones o solicitando su eliminación.</p></section>
+      <section><h2>5. Conservación</h2><p>Los datos se conservan mientras exista una cuenta activa o sean necesarios para prestar el servicio. Las cuentas y contenidos pueden eliminarse mediante una solicitud al correo de contacto.</p></section>
+      <section><h2>6. Destinatarios</h2><p>LANVÍA no vende datos personales. En el prototipo actual, los datos se almacenan en el navegador del dispositivo. Antes de publicar una versión real se debe configurar un almacenamiento seguro en servidor y cifrado de contraseñas.</p></section>
+      <section><h2>7. Derechos</h2><p>Puede solicitar acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a <a href="mailto:altas@lanvia.example">altas@lanvia.example</a>.</p></section>
+      <section><h2>8. Seguridad y almacenamiento local</h2><p>Este entorno de demostración utiliza almacenamiento local del navegador para cuentas de prueba, sesiones, favoritas y reseñas. No utilice contraseñas reales ni datos sensibles en la versión de prueba.</p></section>
+      <section><h2>9. Cookies y navegación</h2><p>El sitio puede utilizar almacenamiento técnico en el navegador para mantener la sesión y las preferencias. No se utilizarán cookies publicitarias en esta propuesta sin consentimiento previo.</p></section>
+    </article>
+  </main>
+  <footer><p>Altas presenciales: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p><p><a href="formularios.html">Formularios</a> · <a href="legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

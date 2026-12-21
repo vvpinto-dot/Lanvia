@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipo | LANVÍA</title>
+  <link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+  <header>
+    <a class="menu" href="index.html"><img src="Logo.index.jpeg" width="50" height="50" alt="LANVÍA"><span class="menutexto"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Directorio profesional</a></li><li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="equipo.html">Equipo</a></li><li><a href="proyectos.html">Proyectos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion"><a class="btn sec" href="formularios.html#login">Iniciar sesión</a><a class="btn" href="formularios.html#registro">Registrarse</a></div>
+    <div id="con-sesion" class="sesion" hidden><span id="saludo"></span><a class="btn" href="formularios.html#alta">Dar de alta un servicio</a><button type="button" class="btn sec" id="salir">Cerrar sesión</button></div>
+  </header>
+  <main>
+    <section class="pagina-intro">
+      <p class="miembro-cargo">El equipo humano</p>
+      <h1>Estudiantes DAW comprometidos con el impacto social en Bilbao</h1>
+      <p>LANVÍA nace como un proyecto académico y tecnológico desarrollado íntegramente por cuatro estudiantes de Desarrollo de Aplicaciones Web. Combinamos desarrollo web y diseño centrado en las personas para crear una herramienta útil, replicable y cercana.</p>
+    </section>
+    <section class="equipo-grid" aria-label="Equipo de desarrollo LANVÍA">
+      <article class="miembro"><div class="miembro-foto" aria-hidden="true">VP</div><div class="miembro-contenido"><p class="miembro-cargo">Coordinador de Proyecto & Diseñador UX/UI (Frontend)</p><h2>Vito Pinto</h2><p>Responsable de la visión estratégica, la arquitectura de la información y la experiencia de usuario. Ha definido el sistema de diseño Bilbao Vanguardia para asegurar una plataforma accesible e intuitiva.</p></div></article>
+      <article class="miembro"><div class="miembro-foto" aria-hidden="true">AG</div><div class="miembro-contenido"><p class="miembro-cargo">Arquitecto Backend & Base de Datos</p><h2>Aritz Gutiérrez</h2><p>Encargado de la estructura lógica del directorio y del sistema de gestión, con especial atención al registro, la validación de perfiles y la seguridad del motor de búsqueda.</p></div></article>
+      <article class="miembro"><div class="miembro-foto" aria-hidden="true">GS</div><div class="miembro-contenido"><p class="miembro-cargo">Desarrollador Frontend & Accesibilidad Web</p><h2>Gorka Sanjuan</h2><p>Especializado en interfaces fluidas y adaptables a todos los tamaños de pantalla, optimización del rendimiento y cumplimiento de estándares de accesibilidad.</p></div></article>
+      <article class="miembro"><div class="miembro-foto" aria-hidden="true">EO</div><div class="miembro-contenido"><p class="miembro-cargo">Desarrollador Full-Stack & Gestión de Contenidos</p><h2>Euken Odiaga</h2><p>Responsable de integrar la Tarifa Social, la Red de Mentorías y los flujos de contacto y alta de profesionales, velando por la escalabilidad del proyecto.</p></div></article>
+    </section>
+  </main>
+  <footer><p>Altas presenciales: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p><p><a href="formularios.html">Formularios</a> · <a href="legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

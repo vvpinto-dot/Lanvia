@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventos | LANVÍA</title>
+  <link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+  <header>
+    <a class="menu" href="index.html"><img src="Logo.index.jpeg" width="50" height="50" alt="LANVÍA"><span class="menutexto"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Directorio profesional</a></li>
+      <li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="equipo.html">Equipo</a></li>
+      <li><a href="proyectos.html">Proyectos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion"><a class="btn sec" href="formularios.html#login">Iniciar sesión</a><a class="btn" href="formularios.html#registro">Registrarse</a></div>
+    <div id="con-sesion" class="sesion" hidden><span id="saludo"></span><a class="btn" href="catalogo.html?favoritas=1">Mis favoritas</a><button type="button" class="btn sec" id="salir">Cerrar sesión</button></div>
+  </header>
+  <main>
+    <section class="pagina-intro">
+      <p class="miembro-cargo">Agenda LANVÍA</p>
+      <h1>Eventos del Distrito 03</h1>
+      <p>Jornadas de empleo, emprendimiento, formación, mentorías y encuentros comunitarios en Bilbao y sus entidades de apoyo.</p>
+    </section>
+
+    <section class="buscador-eventos" aria-label="Buscador de eventos">
+      <div><label for="buscar-evento">Buscar</label><input type="search" id="buscar-evento" placeholder="Nombre, institución o actividad"></div>
+      <div><label for="fecha-evento">Fecha</label><select id="fecha-evento"><option value="">Todas las fechas</option></select></div>
+      <div><label for="lugar-evento">Lugar</label><select id="lugar-evento"><option value="">Todos los lugares</option></select></div>
+      <div><label for="tipo-evento">Tipo</label><select id="tipo-evento"><option value="">Todos los tipos</option></select></div>
+    </section>
+
+    <p id="total-eventos" class="eventos-total" role="status"></p>
+    <section id="eventos-listado" class="eventos-grid-completo" aria-label="Listado completo de eventos"></section>
+  </main>
+  <footer><p>Altas presenciales: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p><p><a href="formularios.html">Formularios</a> · <a href="legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

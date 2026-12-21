@@ -1,0 +1,1221 @@
+A. Administración (5 perfiles)
+id_usuario
+
+Username (PK)
+
+Nombre
+
+Apellido
+
+Cargo (1 línea)
+
+Correo Electrónico
+
+contraseña
+
+101
+
+admin_emakumeak1
+
+Miren
+Garbiñe
+
+Agirre
+
+Coordinadora
+Técnica
+Emakumeak
+
+magirre@emakumeakbilbao.eus
+
+101101
+
+102
+
+admin_ayto_d03
+
+Iker
+
+Zubizarreta
+
+Dinamizador
+OtxarkoagaTxurdinaga
+
+izubizarreta@bilbao.eus
+
+102102
+
+103
+
+gestor_lanbide
+
+Nerea
+
+Etxebarria
+
+Orientadora
+Autoempleo de
+Lanbide
+
+netxebarria@lanbide.eus
+
+103103
+
+104
+
+admin_centrocivico
+
+Aitor
+
+Goikoetxea
+
+Gestión Centro
+Municipal de
+Otxarkoaga
+
+agoikoetxea@bilbao.eus
+
+104104
+
+105
+
+gestora_eventos
+
+Leire
+
+Mendizabal
+
+Responsable
+Formación y
+Talleres
+
+lmendizabal@emakumeakbilbao.eus
+
+105105
+
+B. Profesionales / Trabajadoras (16 perfiles) -prefijo 21
+id_us
+uario
+(PK)
+
+216
+
+217
+
+DNI
+
+16054
+321A
+
+30678
+912B
+
+Nom
+bre
+
+Amai
+a
+
+Bego
+ña
+
+Apelli
+do
+
+Uriarte
+
+Larrañ
+aga
+
+Nombre
+Comerci
+al
+
+Fontaner
+ía Amaia
+D03
+
+Begoña
+Psicologí
+a
+
+E
+d
+a
+d
+
+42
+
+38
+
+CP
+
+48
+00
+4
+
+48
+00
+4
+
+Área
+
+Fontaner
+ía
+
+Psicolog
+ía
+
+Subárea
+
+Reparaci
+ones
+
+Terapia
+Adultos
+
+Tip
+o
+
+Ser
+vicio
+
+Ser
+vicio
+
+Subcat
+egoría
+E-R
+
+Cita
+
+Cita /
+Asesorí
+a
+
+Precio
+
+Descripción
+/ Datos
+clave
+
+contraseña
+
+45 €/h
+
+Reparación
+de fugas,
+cambio de
+grifería y
+calderas en
+Txurdinaga.
+
+216216
+
+55 €/
+sesión
+
+Terapia
+individual y
+gestión de
+ansiedad. N.º
+Colegiada:
+BI-04512
+(oculto).
+
+217217
+
+218
+
+219
+
+210
+
+78912
+345C
+
+45678
+123D
+
+14987
+654E
+
+Fati
+ma
+Zahr
+a
+
+Irati
+
+Rosa
+Marí
+a
+
+El
+Amran
+i
+
+Bilbao
+
+Gutiérr
+ez
+
+Costuras
+y
+Arreglos
+Fatima
+
+FisioBeg
+oña
+
+Huerta
+Urbana
+Artxanda
+
+35
+
+31
+
+54
+
+48
+00
+4
+
+48
+00
+4
+
+48
+00
+7
+
+Textil
+
+Medicina
+y Salud
+
+Agricultu
+ra
+
+Modister
+ía
+
+Fisiotera
+pia
+
+Producto
+s Km0
+
+Ser
+vicio
+
+Ser
+vicio
+
+Ser
+vicio
+
+Servicio
+
+Cita
+
+Servicio
+
+Desde 10
+€
+
+Arreglos de
+ropa, bajos,
+cremalleras y
+confección a
+medida en
+Otxarkoaga.
+
+218218
+
+42 €/
+sesión
+
+Fisioterapia
+deportiva y
+suelo
+pélvico. N.º
+Colegiada:
+48-2890
+(oculto).
+
+219219
+
+18 €/cesta
+
+Cestas
+semanales
+de verdura
+ecológica y
+conservas
+artesanales.
+
+210210
+
+2111
+
+2112
+
+2113
+
+72456
+789F
+
+306112
+23G
+
+16099
+887H
+
+Nahi
+a
+
+Yola
+nda
+
+Olatz
+
+Olabar
+ria
+
+Mendo
+za
+
+Zabale
+ta
+
+Nahia
+Estilistas
+
+Sabores
+de Mi
+Tierra
+Catering
+
+Olatz
+Luz y
+Hogar
+
+29
+
+46
+
+39
+
+48
+00
+4
+
+48
+00
+4
+
+48
+00
+4
+
+Cuidado
+s
+Personal
+es
+
+Restaur
+ación
+
+Electrici
+dad
+
+Peluquer
+ía
+
+Comida
+Casera
+
+Manteni
+miento
+
+Ser
+vicio
+
+Ser
+vicio
+
+Ser
+vicio
+
+Cita
+
+Servicio
+
+Cita
+
+Desde 20
+€
+
+Corte,
+coloración
+orgánica y
+peinados a
+domicilio
+para
+mayores.
+
+21112111
+
+12 €/menú
+
+Menús
+caseros por
+encargo,
+repostería
+sin gluten y
+catering
+vecinal.
+
+21122112
+
+40 €/h
+
+Instalación
+de
+iluminación
+LED,
+boletines y
+pequeñas
+averías.
+
+21132113
+
+2114
+
+2115
+
+2116
+
+78944
+556J
+
+44556
+677K
+
+16033
+445L
+
+Kold
+obik
+e
+
+Lucí
+a
+
+Mait
+e
+
+Arana
+
+Ferná
+ndez
+
+Aldeko
+a
+
+Jardines
+del Norte
+
+Lúmina
+Cerámic
+a Bilbao
+
+Asesoría
+Aldekoa
+
+48
+
+33
+
+51
+
+48
+00
+4
+
+48
+00
+6
+
+48
+00
+4
+
+Jardinerí
+a
+
+Artesaní
+a
+
+Administ
+ración
+
+Terrazas
+y Patios
+
+Producto
+s
+
+Autónom
+as
+
+Ser
+vicio
+
+Ser
+vicio
+
+Ser
+vicio
+
+Cita
+
+Servicio
+
+Asesorí
+a
+
+30 €/h
+
+Poda, diseño
+de balcones
+urbanos y
+mantenimient
+o
+comunitario.
+
+21142114
+
+Desde 15
+€
+
+Vajillas
+artesanales,
+macetas
+pintadas a
+mano y
+regalos
+personalizad
+os.
+
+21152115
+
+50 €/mes
+
+Gestión
+fiscal, alta de
+autónomas y
+tramitación
+de ayudas
+Lanbide.
+
+21162116
+
+2117
+
+2118
+
+2119
+
+72588
+990M
+
+30655
+443N
+
+79012
+398P
+
+Ainh
+oa
+
+Elen
+a
+
+Sora
+ya
+
+Landa
+
+Ainhoa
+Adiestra
+miento
+Canino
+
+Garme
+ndia
+
+Garmen
+dia
+Pintura y
+Deco
+
+Beníte
+z
+
+Cuidado
+s con
+Corazón
+
+28
+
+44
+
+41
+
+48
+00
+4
+
+48
+00
+4
+
+48
+00
+4
+
+Animale
+s
+
+Reforma
+s
+
+Cuidado
+s
+Personal
+es
+
+Educaci
+ón
+Canina
+
+Pintura
+
+Mayores
+
+Ser
+vicio
+
+Ser
+vicio
+
+Ser
+vicio
+
+Cita
+
+Presupu
+esto
+
+Cita
+
+25 €/
+sesión
+
+Paseos
+educativos y
+modificación
+de conducta
+en parques
+del distrito.
+
+21172117
+
+NULL
+(Presupue
+sto/m²)
+
+Pintura de
+pisos,
+alisado de
+paredes y
+restauración
+de muebles.
+
+21182188
+
+14 €/h
+
+Acompañami
+ento
+hospitalario,
+recados y
+apoyo
+domiciliario a
+mayores.
+
+21192119
+
+2120
+
+2121
+
+16077
+665Q
+
+45890
+123R
+
+Gara
+zi
+
+Patri
+cia
+
+Iturriag
+a
+
+Villalo
+bos
+
+Garazi
+Fotografí
+a
+
+Panaderí
+a
+Artesana
+Txurdi
+
+30
+
+37
+
+48
+00
+7
+
+48
+00
+4
+
+Comunic
+ación
+
+Restaur
+ación
+
+Fotografí
+a
+
+Panader
+ía
+
+Ser
+vicio
+
+Ser
+vicio
+
+Servicio
+
+Servicio
+
+60 €/pack
+
+Fotografía de
+producto
+para
+comercios
+locales y
+retratos
+profesionales
+.
+
+21202120
+
+Desde
+3,50 €
+
+Pan de masa
+madre,
+bollería
+tradicional
+vasca y
+tartas por
+encargo.
+
+21212121
+
+C. Estudiantes / Aprendices (4 perfiles) prefijo 22
+id_usu
+ario
+(PK)
+
+2222
+
+2223
+
+DNI
+
+7912345
+6S
+
+7923456
+7T
+
+Nom
+bre
+
+Ane
+Miren
+
+Salm
+a
+
+Apellid
+o
+
+Salgado
+
+Boudiaf
+
+Ed
+ad
+
+20
+
+22
+
+CP
+
+480
+04
+
+480
+04
+
+Centro
+de
+Formaci
+ón
+
+CIFP
+Txurdina
+ga LHII
+
+UPV/
+EHU
+(Sarriko)
+
+Subá
+rea
+
+Tipo
+
+Informát
+ica
+
+Sopor
+te
+Web
+
+Servic
+io /
+Mento
+ría
+
+Educaci
+ón
+
+Apoy
+o
+Escol
+ar
+
+Servic
+io /
+Mento
+ría
+
+Área
+
+Precio
+
+Descripción
+(Tarifa Social)
+
+¿Bus
+ca
+Práct
+icas?
+
+contr
+aseñ
+a
+
+10 €/
+servici
+o
+
+Creación de webs
+básicas para
+comercios y
+mentoría de
+ofimática.
+
+Sí
+
+2222
+2222
+
+8 €/h
+
+Clases de
+refuerzo de
+matemáticas e
+inglés para ESO y
+mentoría a
+alumnas.
+
+Sí
+
+2223
+2223
+
+2224
+
+2225
+
+7934567
+8V
+
+7945678
+9W
+
+June
+
+Paula
+
+Etxeberr
+ia
+
+Santam
+aría
+
+19
+
+24
+
+480
+04
+
+CIFP
+Emilio
+Campuz
+ano
+
+480
+06
+
+Escuela
+de Arte
+y Diseño
+
+Cuidad
+os
+Person
+ales
+
+Estéti
+ca
+
+Servic
+io /
+Aseso
+ría
+
+9 €/
+sesión
+
+Manicura básica,
+maquillaje de
+evento y asesoría
+de cuidado facial.
+
+No
+
+2224
+2224
+
+Diseño
+
+Rede
+s
+Social
+es
+
+12 €/
+pack
+
+Diseño de
+carteles, tarjetas
+de visita y gestión
+básica de
+Instagram.
+
+Servic
+io
+
+Sí
+
+2225
+2225
+
+CP
+
+Dirección
+(Bilbao)
+
+Perfil de
+Consumo
+Habitual
+
+contraseña
+
+48004
+
+Avda.
+Gabriel
+Aresti,
+Txurdinaga
+
+Busca fontanería,
+electricidad y
+cestas de verdura
+ecológica semanal.
+
+11261126
+
+D. Usuarios/as Comunes — Vecindario (5 perfiles) prefijo 11
+
+id_usuario
+(PK)
+
+1126
+
+Email
+
+javier.ruiz@gmail.com
+
+Nombre
+
+Javier
+
+Apellido
+
+Ruiz
+
+Edad
+
+49
+
+1127
+
+1128
+
+1129
+
+1130
+
+carmen.solis@hotmail.com
+
+unai.alkorta@euskalnet.net
+
+marta.iglesias@gmail.com
+
+joseba.arteta@yahoo.es
+
+Carmen
+
+Unai
+
+Marta
+
+Joseba
+
+Solís
+
+Alkorta
+
+Iglesias
+
+Arteta
+
+68
+
+34
+
+41
+
+57
+
+Calle
+Zizeruena,
+Otxarkoaga
+
+Contrata
+peluquería a
+domicilio, arreglos
+de costura y
+acompañamiento.
+
+11271127
+
+48004
+
+Calle Julián
+Gaiarre,
+Txurdinaga
+
+Contrata
+fisioterapia,
+adiestramiento
+canino y comida
+casera.
+
+11281128
+
+48006
+
+Calle
+Santutxu,
+Santutxu
+
+Busca apoyo
+escolar para su
+hijo, fotografía y
+cerámica artesanal.
+
+11291129
+
+Grupo
+Lozoño,
+Otxarkoaga
+
+Contrata pintura de
+interiores,
+panadería
+artesanal y
+jardinería.
+
+11301130
+
+48004
+
+48004
+
+

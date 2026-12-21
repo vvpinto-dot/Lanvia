@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | LANVÍA</title>
+  <link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+  <header>
+    <a class="menu" href="index.html"><img src="Logo.index.jpeg" width="50" height="50" alt="LANVÍA"><span class="menutexto"><strong>LANVÍA</strong><small>Red de Servicios Distrito 03 · Bilbao</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" aria-label="Principal"><ul>
+      <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Directorio profesional</a></li><li><a href="catalogo.html?modo=social">Tarifa social y mentorías</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="equipo.html">Equipo</a></li><li><a href="proyectos.html">Proyectos</a></li>
+    </ul></nav>
+    <div id="sin-sesion" class="sesion"><a class="btn sec" href="formularios.html#login">Iniciar sesión</a><a class="btn" href="formularios.html#registro">Registrarse</a></div>
+    <div id="con-sesion" class="sesion" hidden><span id="saludo"></span><a class="btn" href="formularios.html#alta">Dar de alta un servicio</a><button type="button" class="btn sec" id="salir">Cerrar sesión</button></div>
+  </header>
+  <main>
+    <section class="pagina-intro">
+      <p class="miembro-cargo">Sobre el Proyecto: LANVÍA</p>
+      <h1>Conectando el talento femenino del Distrito 03 de Bilbao</h1>
+    </section>
+
+    <section class="proyecto-seccion">
+      <img src="fotos otros recursos/grupo de mujeres trabajando ilustracion azul.avif" alt="Red de mujeres profesionales trabajando">
+      <div>
+        <h2>¿Qué es LANVÍA?</h2>
+        <p>LANVÍA es un catálogo digital multiplataforma (web y móvil) diseñado para dar visibilidad real y directa a las mujeres profesionales, autónomas y estudiantes del Distrito 03 de Bilbao (Otxarkoaga-Txurdinaga). Funciona como un índice vivo de servicios y productos —desde fontanería, electricidad o modistería, hasta psicología, fisioterapia, medicina o peluquería— impulsado desde el ámbito asociativo para fortalecer el comercio local y el autoempleo femenino.</p>
+      </div>
+    </section>
+
+    <section class="proyecto-seccion proyecto-seccion-inversa">
+      <img src="fotos otros recursos/mujeres trabajadoras en la historia.jpg" alt="Trayectoria de mujeres trabajadoras">
+      <div>
+        <h2>¿Por qué nace este proyecto?</h2>
+        <p>Detectamos que muchas iniciativas centradas en la visibilización del trabajo feminizado se enfocan en el debate sobre la brecha salarial, pero descuidan lo más importante en el entorno digital: la experiencia de usuario.</p>
+        <p>Nuestro objetivo es resolver ese problema de usabilidad. Queremos que cualquier vecino o vecina de Bilbao, sin importar su edad o destreza digital, pueda entrar en LANVÍA, buscar, comparar, contrastar y contactar en pocos clics con una profesional de confianza en su propio barrio.</p>
+      </div>
+    </section>
+
+    <section class="proyecto-seccion">
+      <img src="fotos otros recursos/mentorias azul.png" alt="Modelo de apoyo y tarifa social">
+      <div>
+        <h2>Un modelo gratuito, verificado y sostenible</h2>
+        <p>LANVÍA parte de un modelo pensado para ser 100% gratuito para las usuarias, tanto para quienes buscan un servicio como para las mujeres que se anuncian. Se plantea con el respaldo institucional de Emakumeak, Lanbide y el Ayuntamiento de Bilbao, en línea con los objetivos de la Agenda 2030.</p>
+        <p><strong>Verificación presencial:</strong> Todas las profesionales acreditan su oficio o actividad presencialmente en la asociación antes de figurar en el catálogo.</p>
+        <p><strong>Red de Estudiantes y Tarifa Social:</strong> Las estudiantes que acreditan su matrícula en centros de formación pueden ofrecer mentorías, apoyo pedagógico o servicios iniciales a precios reducidos o gratuitos.</p>
+      </div>
+    </section>
+
+    <section class="proyecto-seccion proyecto-seccion-inversa">
+      <img src="fotos otros recursos/txurdinaga foto avenida.jpg" alt="Barrio de Otxarkoaga-Txurdinaga">
+      <div>
+        <h2>Arquitectura tecnológica Mobile-First</h2>
+        <p>El proyecto está concebido para ser accesible desde cualquier dispositivo —móvil, tableta u ordenador— utilizando estándares web limpios (HTML5 y CSS3). Su diseño prioriza el alto contraste, la lectura cómoda y una navegación directa.</p>
+        <p>Las seis áreas clave son: Inicio, Directorio de Profesionales, Directorio de Gestión, Servicios con Tarifa Social, Red de Mentorías y Contacto/Alta.</p>
+      </div>
+    </section>
+  </main>
+  <footer><p>Altas presenciales: <a href="mailto:altas@lanvia.example">altas@lanvia.example</a></p><p><a href="formularios.html">Formularios</a> · <a href="legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
